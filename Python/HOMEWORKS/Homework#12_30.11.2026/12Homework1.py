@@ -1,8 +1,12 @@
 #1
 
-def find_min_in_list(numbers):
-    minimal = min(numbers)
-    return numbers.index(minimal)
+def min_index(item):
+    if not item:
+        return None
+    mini = 0
+    for i in range(1, len(item)):
+        if item [i] < item [mini]:
+            mini = i
+    return mini
 
-numbers_list = [8, 4, 2, 8, 10]
-print(find_min_in_list(numbers_list))
+print(min_index([1000, 37, 1, 61, 21]))

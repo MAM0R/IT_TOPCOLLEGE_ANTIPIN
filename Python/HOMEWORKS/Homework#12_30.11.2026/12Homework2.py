@@ -1,11 +1,11 @@
 #2
 
-def sort_string_numbers(num_str):
-    numbers_sort = []
-    numbers_sort.append(num_str)
-    numbers_sort.sort()
-    return numbers_sort
+def sorted_line(numbers):
+    num = [int(i) for i in numbers.split()]
+    num.sort()
+    numbers = ' '.join(map(str, num))
+    return numbers
 
-nums = list(map(int, input().split()))
+numbers = '1000 37 1 61 21'
 
-print (sort_string_numbers(nums))
+print(sorted_line(numbers))
